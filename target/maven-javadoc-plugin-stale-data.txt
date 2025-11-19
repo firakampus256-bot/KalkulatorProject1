@@ -1,0 +1,52 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+@argfile
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+-source
+'21'
+-sourcepath
+'/Users/andisyafira/Downloads/KalkulatorFandiMaulana/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'KalkulatorFandiMaulana 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'KalkulatorFandiMaulana 1.0-SNAPSHOT API'
+utmj.kalkulatorfandimaulana
+'/Users/andisyafira/Downloads/KalkulatorFandiMaulana/src/main/java/kalku.java'
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/src/main/java/kalku.java = 1763446383000
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/src/main/java/kalku.form = 1763446383000
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/src/main/java = 1763397061000
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/tag-search-index.js = 1763534010548
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/overview-tree.html = 1763534010509
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/module-search-index.js = 1763534010542
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/index.html = 1763534010517
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/package-search-index.js = 1763534010547
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/package-use.html = 1763534010493
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/serialized-form.html = 1763534010473
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/index-all.html = 1763534010568
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/allpackages-index.html = 1763534010541
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/member-search-index.js = 1763534010548
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/kalku.html = 1763534010251
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/overview-summary.html = 1763534010572
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/help-doc.html = 1763534010576
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/package-summary.html = 1763534010340
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/package-tree.html = 1763534010353
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/element-list = 1763534010326
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/search.html = 1763534010570
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/allclasses-index.html = 1763534010537
+/Users/andisyafira/Downloads/KalkulatorFandiMaulana/target/reports/apidocs/type-search-index.js = 1763534010548
